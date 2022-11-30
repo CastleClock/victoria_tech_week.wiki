@@ -20,6 +20,8 @@ Tech Week
 - See Event Schedule
 [under buttons]
 Want to host an event? [Host an event]()
+![New Drawing 4](https://user-images.githubusercontent.com/44660674/204868613-9fd1f76f-6dd7-4dae-9ea2-7da3458538f6.svg)
+
 
 [Logos section]
 
