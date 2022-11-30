@@ -5,7 +5,7 @@ Victoria Tech Week Logo Image
 
 
 [Middle]
-Schedule https://lu.ma/u/usr-gK3gfpfcLiYYB7I
+Schedule https://lu.ma/victoria-tech-week
 FAQ
 Host Event
 
@@ -86,3 +86,6 @@ placeholder: LinkedIn Url
 
 Information provided will be shared with Victoria Tech Week’s partners for the purpose of sending event invites and other relevant information. We will not sell or share this information with any third parties.
 
+
+[Host event pop up]
+Submit details of the event to Luma page or send email with event details to events@victoriatechweek.com
