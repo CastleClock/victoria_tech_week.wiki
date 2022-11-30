@@ -21,7 +21,7 @@ Tech Week
 - Register to attend
 - See Event Schedule
 [under buttons]
-Want to host an event? [Host an event]()
+Want to host an event? [Host an event]Link to host event pop up
 ![New Drawing 4](https://user-images.githubusercontent.com/44660674/204868613-9fd1f76f-6dd7-4dae-9ea2-7da3458538f6.svg)
 
 
@@ -53,11 +53,11 @@ What kind of events should I expect?
 Events will range from fireside chats to expert panels to workshops. There will be something for everyone. [See event schedule here](https://victoriatechweek.com/events).
 
 I want to host an event, what do I do?
-Fill in the signup form and we’ll be in touch with you shortly. Otherwise, reach out to us via Twitter!
+Submit details of the event to Luma page or send email with event details to events@victoriatechweek.com, or reach out via twitter
 
 [Meet up sections]
 Hosting a community meetup?
-[Host an event link]()
+[Host an event link]() Link to Host an event pop up 
 
 [Footer]
 [Left]
