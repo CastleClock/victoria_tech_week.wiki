@@ -5,7 +5,7 @@ Victoria Tech Week Logo Image
 
 
 [Middle]
-Schedule
+Schedule https://lu.ma/u/usr-gK3gfpfcLiYYB7I
 FAQ
 Host Event
 
