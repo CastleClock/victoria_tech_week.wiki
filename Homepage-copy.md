@@ -1,6 +1,8 @@
 [Top Banner]
 [Left]
 Victoria Tech Week Logo Image 
+![New Drawing 5](https://user-images.githubusercontent.com/44660674/204874102-26d15841-7e2c-43cb-bf80-bd62559d306a.png)
+
 
 [Middle]
 Schedule
@@ -67,4 +69,20 @@ Designed and created by Jackrabbit Ops team
 [Right]
 Twitter icon https://twitter.com/victechweek
 © Victoria Tech Week 2023 [Autofill in year]
+
+
+[Register Pop Up]
+Register for Victoria Tech Week
+Email
+placeholder: Email
+First Name
+placeholder: First Name
+Last Name
+placeholder: Last Name
+Location
+placeholder: Location
+LinkedIn
+placeholder: LinkedIn Url
+
+Information provided will be shared with Victoria Tech Week’s partners for the purpose of sending event invites and other relevant information. We will not sell or share this information with any third parties.
 
